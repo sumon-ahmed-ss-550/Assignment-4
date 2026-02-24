@@ -232,7 +232,7 @@ function renderCards(list) {
                 
                 class="card-delete-btn cursor-pointer text-[32px] hover:scale-120 duration-400 transition-all text-red-600"
               >
-                🗑️
+                
               </button>
             </div>
           </div>
@@ -243,7 +243,7 @@ function renderCards(list) {
           </div>
           <div class="mb-5">
             <span class="status px-3 py-2 rounded-full text-[10px] font-bold uppercase tracking-[2px] ${statusClass}">
-              ${item.status === "Interview" ? "✅ Interview" : item.status === "Rejected" ? "❌ Rejected" : "📌 " + item.status}
+              ${item.status === "Interview" ? "Interview" : item.status === "Rejected" ? " Rejected" : " " + item.status}
             </span>
             <p class="description border-l-2 mt-5 border-white/10 pl-4 italic text-[#64748b]">
               ${item.description}
