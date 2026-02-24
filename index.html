@@ -10,28 +10,28 @@
     <!-- css link -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body class="md:w-[1110px] mx-auto bg-[#030712] p-5 overflow-x-hidden">
+  <body class="md:w-[1110px] mx-auto bg-[#141414] p-5 overflow-x-hidden">
     <!-- header section -->
     <header class="my-[60px]">
       <div>
-        <h1 class="md:text-[32px] text-[24px] text-[#22c55e] font-bold mb-5">
+        <h1 class="md:text-[32px] text-[24px] text-[#0c632c] font-bold mb-5">
           Job Application Tracker
         </h1>
         <div class="grid grid-cols-3 gap-4">
-          <div class="p-5 bg-[#070f2575] rounded-3xl md:text-start text-center">
-            <p class="font-medium mb-2 text-[#f97316]">📊 Total</p>
-            <p class="font-bold text-[24px] text-[#fbbf24]">
+          <div class="p-5 bg-[#0f276b75] rounded-3xl md:text-start text-center">
+            <p class="font-medium mb-2 text-[#1646ca]">Total</p>
+            <p class="font-bold text-[24px] text-[#6b5621]">
               <span id="total-count">0</span>
             </p>
           </div>
-          <div class="p-5 bg-[#070f2575] rounded-3xl md:text-start text-center">
-            <p class="font-medium mb-2 text-[#4ade80]">✅ Interview</p>
+          <div class="p-5 bg-[#0f276b75] rounded-3xl md:text-start text-center">
+            <p class="font-medium mb-2 text-[#4ade80]">Interview</p>
             <p class="font-bold text-[24px] text-[#86efac]">
               <span id="interview-count">0</span>
             </p>
           </div>
-          <div class="p-5 bg-[#070f2575] rounded-3xl md:text-start text-center">
-            <p class="font-medium mb-2 text-[#f87171]">❌ Rejected</p>
+          <div class="p-5 bg-[#0f276b75] rounded-3xl md:text-start text-center">
+            <p class="font-medium mb-2 text-[#f87171]">Rejected</p>
             <p class="text-[#fca5a5] font-bold text-[24px]">
               <span id="rejected-count">0</span>
             </p>
@@ -39,6 +39,105 @@
         </div>
       </div>
     </header>
+
+    <!-- button section -->
+    <section>
+      <div class="md:flex md:justify-between items-center">
+        <div class="flex mb-10 gap-2 md:gap-4 md:w-full px-3">
+          <button
+            onclick="toggleStyle('all-filter-btn')"
+            id="all-filter-btn"
+            class="px-8 hover:scale-102 scale-96 duration-300 cursor-pointer py-3 rounded-2xl backdrop-blur-lg bg-blue-600/40 text-white border border-blue-400/50 shadow-lg transition-all font-bold"
+          >
+            All
+          </button>
+          <button
+            onclick="toggleStyle('interview-filter-btn')"
+            id="interview-filter-btn"
+            class="px-4 hover:scale-102 scale-96 duration-300 cursor-pointer md:px-8 py-3 rounded-2xl backdrop-blur-lg bg-white/5 text-white/40 border border-white/10 hover:bg-white/10 font-bold"
+          >
+            Interview
+          </button>
+          <button
+            onclick="toggleStyle('rejected-filter-btn')"
+            id="rejected-filter-btn"
+            class="px-4 hover:scale-102 scale-96 duration-300 cursor-pointer md:px-8 py-3 rounded-2xl backdrop-blur-lg bg-white/5 text-white/40 border border-white/10 hover:bg-white/10 transition-all font-bold"
+          >
+            Rejected
+          </button>
+        </div>
+        <div
+          class="text-center justify-center items-center flex bg-[#1e1b4b] text-[#c4b5fd] p-4 rounded-2xl mb-5"
+        >
+          <div class="">
+            <div id="interview-show" class="mr-1 hidden">
+              <p class="flex gap-1">
+                <span id="interview-count-of">0</span> of
+              </p>
+            </div>
+            <div id="rejected-show" class="mr-1 hidden">
+              <p class="flex gap-1"><span id="rejected-count-of">0</span> of</p>
+            </div>
+          </div>
+          <p class="flex gap-1"><span id="total-job-count">0</span> Jobs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- card-1 section -->
+    <section>
+      <div
+        class="card backdrop-blur-3xl bg-white/2 hover:bg-white/1 transition-all duration-400 hover:border-l-2 hover:border-amber-300 p-6 rounded-2xl"
+      >
+        <div class="flex justify-between items-center">
+          <div class="">
+            <h2
+              class="company-name text-[20px] font-semibold text-[#38bdf8] mb-2"
+            >
+              TechCorp Solutions
+            </h2>
+            <p class="Position text-base text-[#94a3b8] mb-5 italic">
+              Frontend Develope
+            </p>
+          </div>
+          <div class="">
+            <button
+              class="card-delete-btn cursor-pointer text-[32px] hover:scale-120 duration-400 transition-all text-red-600"
+            ></button>
+          </div>
+        </div>
+        <div class="text-[#cbd5e1] mb-5">
+          <span class="Location">Remote</span>
+          <span class="Type"> Full-time</span>
+          <span class="Salary">$80k - $100k</span>
+        </div>
+        <div class="mb-5">
+          <span
+            class="status px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-bold uppercase tracking-[2px] text-white/40"
+          >
+            Not Applied</span
+          >
+          <p
+            class="description border-l-2 mt-5 border-white/10 pl-4 italic text-[#64748b]"
+          >
+            "Build responsive web applications using React and modern CSS
+            frameworks."
+          </p>
+        </div>
+        <div class="flex gap-2">
+          <button
+            class="interview-btn hover:scale-102 scale-96 duration-300 cursor-pointer px-8 py-3 rounded-2xl backdrop-blur-lg bg-green-500/30 text-green-400 border-green-500/50 hover:bg-green-300/30 transition-all font-bold"
+          >
+            Interview
+          </button>
+          <button
+            class="rejected-btn hover:scale-102 scale-96 duration-300 cursor-pointer px-8 py-3 rounded-2xl backdrop-blur-lg bg-red-500/30 text-red-300 border-red-500/50 hover:bg-red-600/30 transition-all font-bold"
+          >
+            Rejected
+          </button>
+        </div>
+      </div>
+    </section>
 
     <script src="./js/all.min.js"></script>
     <script src="./js/fontawesome.min.js"></script>
