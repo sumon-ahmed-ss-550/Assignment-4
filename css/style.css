@@ -1,0 +1,20 @@
+/* google font  */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+.geist-font > {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* reset code */
+* {
+  list-style-type: none;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+/* shared style */
+.container {
+  width: 100%;
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
