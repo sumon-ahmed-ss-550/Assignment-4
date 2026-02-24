@@ -1,11 +1,7 @@
-// create empty array for interviewList & rejectedList
-
 let interviewList = [];
 let rejectedList = [];
 let btnDeleteCardList = [];
 let currentStatus = "all-filter-btn";
-
-// select counter section with Dom in javaScript
 
 const totalCountEi = document.getElementById("total-count");
 const totalJobsCountEi = document.getElementById("total-job-count");
@@ -14,13 +10,9 @@ const interViewCountOf = document.getElementById("interview-count-of");
 const rejectedViewCount = document.getElementById("rejected-count");
 const rejectedViewCountOf = document.getElementById("rejected-count-of");
 
-// select filter btn from btn div
-
 const allFilterBtn = document.getElementById("all-filter-btn");
 const interviewFilterBtn = document.getElementById("interview-filter-btn");
 const rejectedFilterBtn = document.getElementById("rejected-filter-btn");
-
-// select all card section and main section
 
 const allCardSection = document.getElementById("all-card");
 const mainContainer = document.querySelector("main");
@@ -28,8 +20,6 @@ const emptyDiv = document.getElementById("empty");
 const showCard = document.getElementById("show-card");
 const interViewShow = document.getElementById("interview-show");
 const rejectedViewShow = document.getElementById("rejected-show");
-
-// calculateCount counter function
 
 function calculateCount() {
   totalCountEi.innerText = allCardSection.children.length;
@@ -42,17 +32,11 @@ function calculateCount() {
 
 calculateCount(); // count update
 
-// change btn style and toggle section
-
 function toggleStyle(id) {
   currentStatus = id;
 
-  // reset all btn style
-
   [allFilterBtn, interviewFilterBtn, rejectedFilterBtn].forEach((btn) => {
     btn.classList.remove("active-btn", "inactive-btn");
-
-    // check btn
 
     if (btn.id === id) {
       btn.classList.add("active-btn"); //add style class
@@ -62,8 +46,6 @@ function toggleStyle(id) {
       btn.classList.remove("active-btn"); //remove style class
     }
   });
-
-  // allCardSection, emptyDiv, showCard, interViewShow & rejectedViewShow section hide and show
 
   if (id === "all-filter-btn") {
     allCardSection.classList.remove("hidden");
@@ -84,8 +66,6 @@ function toggleStyle(id) {
   }
 }
 
-// extractCardData function--->
-
 function extractCardData(card, statusValue) {
   return {
     companyName: card.querySelector(".company-name").innerText.trim(),
@@ -98,11 +78,7 @@ function extractCardData(card, statusValue) {
   };
 }
 
-// main section event delegation
-
 mainContainer.addEventListener("click", function (event) {
-  //  when anyone click card-delete-btn work this condition and remove card from UI
-
   let deleteBtn = event.target.closest(".card-delete-btn");
 
   // case data for delete btn
