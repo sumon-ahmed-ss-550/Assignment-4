@@ -11,10 +11,3 @@
   box-sizing: border-box;
   text-decoration: none;
 }
-/* shared style */
-.container {
-  width: 100%;
-  max-width: 1110px;
-  margin: 0 auto;
-  padding: 0 16px;
-}

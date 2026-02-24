@@ -10,7 +10,36 @@
     <!-- css link -->
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body>
+  <body class="md:w-[1110px] mx-auto bg-[#030712] p-5 overflow-x-hidden">
+    <!-- header section -->
+    <header class="my-[60px]">
+      <div>
+        <h1 class="md:text-[32px] text-[24px] text-[#22c55e] font-bold mb-5">
+          Job Application Tracker
+        </h1>
+        <div class="grid grid-cols-3 gap-4">
+          <div class="p-5 bg-[#070f2575] rounded-3xl md:text-start text-center">
+            <p class="font-medium mb-2 text-[#f97316]">📊 Total</p>
+            <p class="font-bold text-[24px] text-[#fbbf24]">
+              <span id="total-count">0</span>
+            </p>
+          </div>
+          <div class="p-5 bg-[#070f2575] rounded-3xl md:text-start text-center">
+            <p class="font-medium mb-2 text-[#4ade80]">✅ Interview</p>
+            <p class="font-bold text-[24px] text-[#86efac]">
+              <span id="interview-count">0</span>
+            </p>
+          </div>
+          <div class="p-5 bg-[#070f2575] rounded-3xl md:text-start text-center">
+            <p class="font-medium mb-2 text-[#f87171]">❌ Rejected</p>
+            <p class="text-[#fca5a5] font-bold text-[24px]">
+              <span id="rejected-count">0</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
     <script src="./js/all.min.js"></script>
     <script src="./js/fontawesome.min.js"></script>
     <!-- tailwindcss link -->
